@@ -1,5 +1,10 @@
+<<<<<<< HEAD
 #include <iostream>
 #include <string>
+=======
+#include<iostream>
+#include<string>
+>>>>>>> c18a170641bf70b71acbca661998aab50ad44730
 using namespace std;
 int main(int argc, char const *argv[])
 {
