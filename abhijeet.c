@@ -148,7 +148,7 @@ int main(){
     return 0;
 }*/
 //recurrsion
-void num(int n){
+/*void num(int n){
     if(n==0){
         return;
     }
@@ -163,4 +163,4 @@ int main(){
     scanf("%d",&n);
     num(n);
     return 0;
-}
+}*/
