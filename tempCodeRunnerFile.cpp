@@ -1,0 +1,1 @@
+rn1.numerator * rn2.denominator
