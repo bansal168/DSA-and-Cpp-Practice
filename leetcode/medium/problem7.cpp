@@ -13,11 +13,10 @@ public:
             if (INT_MIN / 10 > (reverse) || (reverse) > INT_MAX / 10)
             {
                 return 0;
-
-                break;
             }
             if (((reverse == INT_MAX / 10) && (digit > 7)) || ((reverse == INT_MIN / 10) && (digit < (-8))))
             {
+                return 0;
             }
 
             reverse *= 10;
