@@ -6,7 +6,6 @@ class rectangle
 private:
     int length;
     int width;
-
 public:
     rectangle(int l = 0, int w = 0)
     {
