@@ -11,7 +11,7 @@ public:
         int right = nums.size() - 1;
         while (left <= right)
         {
-            
+
             if (nums[right] == val)
             {
                 if (nums[left] != val)
@@ -32,7 +32,7 @@ public:
                 left++;
             }
         }
-        return right+1;
+        return right + 1;
     }
 };
 int main(int argc, char const *argv[])

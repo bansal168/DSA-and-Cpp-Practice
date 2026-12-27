@@ -1,1 +1,1 @@
-nums[left] = nums[right];
+right++;
