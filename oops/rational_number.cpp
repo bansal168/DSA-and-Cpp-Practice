@@ -21,7 +21,7 @@ class rational_number {
     };
 };
 
-int main(int argc, char const *argv[])
+int main()
 {
     rational_number rn1(16,12),rn2(12,15),rn3;
     rn3 = rn1 + rn2;

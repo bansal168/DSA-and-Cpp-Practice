@@ -26,7 +26,7 @@ int main(int argc, char const *argv[])
     cout<<test :: count << endl;
     test t2;
     cout<<test :: count << endl;
-    cout<<t1.getcount();
+    cout<<test::getcount();
     return 0;
 }
 
